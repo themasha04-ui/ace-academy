@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ace Academy — Tennis Academy</title>
+  <meta name="description" content="Ace Academy — a modern tennis academy for all levels: programs, professional coaches and modern courts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23d4f01e'/%3E%3Cpath d='M5 8c6 3 6 13 0 16M27 8c-6 3-6 13 0 16' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-ball" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="top">
+    <a href="#top" class="logo" aria-label="Ace Academy — home">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3c2.6 0 4.6 2 4.6 4.5 0 1.3-.5 2.4-1.4 3.2 2.2-.6 4.6.3 5.8 2.3 1.3 2.2.6 5-1.5 6.4 1.6 1.4 2 3.8.9 5.7-1.3 2.2-4.1 3-6.4 1.8L16 29l-2-2.1c-2.3 1.2-5.1.4-6.4-1.8-1.1-1.9-.7-4.3.9-5.7-2.1-1.4-2.8-4.2-1.5-6.4 1.2-2 3.6-2.9 5.8-2.3-.9-.8-1.4-1.9-1.4-3.2C11.4 5 13.4 3 16 3z"/></svg>
+      <span>ACE ACADEMY</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#events">Events</a>
+      <a href="#contacts">Contacts</a>
+    </nav>
+    <button class="btn-pill btn-light js-open-booking">Book a Trial <span class="arrow-dot"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span></button>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#about">About</a><a href="#programs">Programs</a><a href="#coaches">Coaches</a><a href="#events">Events</a><a href="#contacts">Contacts</a>
+    <button class="btn-pill btn-lime js-open-booking">Book a Trial</button>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-tint"></div>
+    <h1 class="hero-title" aria-label="Play strong">
+      <span class="word">PLAY</span> <span class="word">STRONG</span>
+    </h1>
+    <img class="hero-player" src="assets/hero_player.webp" alt="Tennis player hitting a forehand">
+    <img class="hero-ball" src="assets/ball.png" alt="" draggable="false">
+    <div class="hero-bottom">
+      <div class="hero-caption" aria-live="polite">
+        <p class="cap-line">Tennis<br>Academy</p>
+      </div>
+      <div class="hero-arrows">
+        <button class="sq-btn" data-dir="-1" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+        <button class="sq-btn" data-dir="1" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <div class="stats reveal">
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 48 48"><path d="M10 4v10m-4-4 4 4 4-4M26 4v10m-4-4 4 4 4-4"/><circle cx="10" cy="22" r="3"/><circle cx="24" cy="22" r="3"/><circle cx="38" cy="22" r="3"/><path d="M4 40c0-5 3-9 6-9s6 4 6 9zM18 40c0-5 3-9 6-9s6 4 6 9zM32 40c0-5 3-9 6-9s6 4 6 9z" class="fill"/></svg>
+      <div><b><span class="count" data-to="500">0</span>+</b><small>Active players</small></div>
+    </div>
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 48 48"><path d="M14 6h20v10a10 10 0 0 1-20 0zM14 9H7c0 7 3 10 8 11M34 9h7c0 7-3 10-8 11M24 26v8m-7 8 7-8 7 8z"/></svg>
+      <div><b><span class="count" data-to="15">0</span></b><small>Years of experience</small></div>
+    </div>
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 48 48"><path d="M6 18 24 6l18 12v22a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M14 24c3-3 6 3 10 0s6 3 10 0M14 31c3-3 6 3 10 0s6 3 10 0"/></svg>
+      <div><b><span class="count" data-to="6">0</span></b><small>Indoor &amp; outdoor courts</small></div>
+    </div>
+    <div class="stat">
+      <svg class="stat-ico" viewBox="0 0 48 48"><ellipse cx="30" cy="17" rx="11" ry="13" transform="rotate(45 30 17)"/><path d="M22 17l13-8m-16 15 18-11M24 27l11-6M23 10l9 15m-15-9 9 14M17 28 5 41l3 3 13-12"/></svg>
+      <div><b><span class="count" data-to="20">0</span>+</b><small>Professional coaches</small></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="label reveal"><span class="label-letter">A</span><span>About Academy</span><i></i></div>
+      <div class="about-top">
+        <h2 class="h2 reveal">A modern tennis<br>academy for<br>all levels</h2>
+        <div class="about-text reveal">
+          <p>We combine professional coaching, modern facilities, and a supportive community to help you reach your goals from your first swing to tournament level.</p>
+          <div class="more" hidden>
+            <p>Every player gets a personal development plan, video analysis of technique and regular progress checks. Juniors, adults and competitive players train in separate groups with the right pace and intensity.</p>
+          </div>
+          <button class="btn-pill btn-dark js-more">More about us <span class="arrow-dot"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span></button>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div class="img-card big reveal tilt"><img src="assets/about_balls.jpg" alt="A pile of yellow tennis balls" loading="lazy"></div>
+        <div class="about-side">
+          <div class="img-card small reveal tilt"><img src="assets/about_court.jpg" alt="Tennis balls on a blue court" loading="lazy"></div>
+          <div class="excellence reveal">
+            <span class="big-num"><span class="count" data-to="15">0</span></span>
+            <span class="exc-title">Years of<br>Excellence</span>
+          </div>
+          <ul class="ticks reveal">
+            <li>Programs for all ages and levels</li>
+            <li>Certified professional coaches</li>
+            <li>Tournament and match support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAMS ============ -->
+    <section class="section" id="programs">
+      <div class="label reveal"><span class="label-letter">P</span><span>Programs</span><i></i></div>
+      <div class="row-head">
+        <h2 class="h2 reveal">Training programs</h2>
+        <button class="link-arrow js-all-programs">View all programs <span class="arrow-dot lime"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span></button>
+      </div>
+      <div class="programs">
+        <article class="program reveal" data-program="0" tabindex="0">
+          <div class="program-img"><img src="assets/prog_beginner.jpg" alt="Smiling player holding two tennis balls" loading="lazy"></div>
+          <div class="program-body">
+            <h3>Beginner Program <span class="mini-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></h3>
+            <p>A great start for those new to tennis.</p>
+          </div>
+        </article>
+        <article class="program reveal" data-program="1" tabindex="0">
+          <div class="program-img"><img src="assets/prog_intermediate.jpg" alt="Player hitting a forehand on a grass court" loading="lazy"></div>
+          <div class="program-body">
+            <h3>Intermediate Program <span class="mini-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></h3>
+            <p>Build your technique, consistency and game strategy.</p>
+          </div>
+        </article>
+        <article class="program reveal" data-program="2" tabindex="0">
+          <div class="program-img"><img src="assets/prog_advanced.jpg" alt="Tennis balls scattered on a hard court" loading="lazy"></div>
+          <div class="program-body">
+            <h3>Advanced Program <span class="mini-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></h3>
+            <p>For competitive players and tournament preparation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ COACHES ============ -->
+    <section class="section" id="coaches">
+      <div class="label reveal"><span class="label-letter">C</span><span>Our Coaches</span><i></i></div>
+      <div class="row-head">
+        <h2 class="h2 reveal">Meet our coaches</h2>
+        <div class="circle-arrows">
+          <button class="circle-btn" data-coach="-1" aria-label="Previous coach"><svg viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+          <button class="circle-btn dark" data-coach="1" aria-label="Next coach"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="coaches reveal">
+        <div class="coach-main">
+          <div class="coach-photo"></div>
+          <div class="coach-info">
+            <h3 class="coach-name"></h3>
+            <small class="coach-role"></small>
+            <p class="coach-bio"></p>
+            <button class="btn-pill btn-lime js-profile">View profile <span class="arrow-dot outline"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span></button>
+          </div>
+        </div>
+        <div class="coach-thumbs"></div>
+      </div>
+    </section>
+
+    <!-- ============ FACILITIES ============ -->
+    <section class="section" id="facilities">
+      <div class="label reveal"><span class="label-letter">F</span><span>Facilities</span><i></i></div>
+      <div class="row-head">
+        <h2 class="h2 reveal">Our facilities</h2>
+        <p class="side-note reveal">Everything you need for effective training, recovery and a comfortable club experience</p>
+      </div>
+      <div class="facilities">
+        <div class="facility-view reveal">
+          <img src="assets/facility_court.jpg" alt="Covered tennis courts" loading="lazy">
+          <div class="facility-caption"><b>6 courts</b><span>Hard courts under a glass roof plus outdoor clay — training all year round.</span></div>
+        </div>
+        <div class="facility-tiles">
+          <button class="tile active reveal" data-i="0">
+            <svg viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="30" rx="3"/><path d="M18 9v30m12-30v30M6 24h36"/></svg>
+            <b>6 courts</b><small>(indoors &amp; outdoors)</small>
+          </button>
+          <button class="tile reveal" data-i="1">
+            <svg viewBox="0 0 48 48"><path d="M6 20v8m5-12v16m0-8h26m0-8v16m5-12v8"/></svg>
+            <b>Fitness zone</b>
+          </button>
+          <button class="tile reveal" data-i="2">
+            <svg viewBox="0 0 48 48"><path d="M10 16h24v12a8 8 0 0 1-8 8h-8a8 8 0 0 1-8-8zM34 19h3a4 4 0 0 1 0 8h-3M8 41h28M16 8v4m6-4v4m6-4v4"/></svg>
+            <b>Cafe &amp; lounge</b>
+          </button>
+          <button class="tile reveal" data-i="3">
+            <svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="36" rx="3"/><path d="M24 6v36M19 22v4m10-4v4"/></svg>
+            <b>Lockers rooms<br>&amp; showers</b>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EVENTS ============ -->
+    <section class="section" id="events">
+      <div class="label reveal"><span class="label-letter">E</span><span>Events</span><i></i></div>
+      <div class="row-head"><h2 class="h2 reveal">Upcoming events</h2></div>
+      <div class="events">
+        <article class="event reveal"><time><b>14</b>DEC</time><div><h3>Winter Junior Cup</h3><p>Tournament for players 10–16 years old. Indoor hard courts.</p></div><button class="btn-pill btn-dark js-open-booking" data-program="Winter Junior Cup">Join</button></article>
+        <article class="event reveal"><time><b>21</b>DEC</time><div><h3>Open Day</h3><p>Free trial lessons, meet the coaches and tour the club.</p></div><button class="btn-pill btn-dark js-open-booking" data-program="Open Day">Join</button></article>
+        <article class="event reveal"><time><b>11</b>JAN</time><div><h3>Doubles Night</h3><p>Friendly doubles mixer with music and the lounge open late.</p></div><button class="btn-pill btn-dark js-open-booking" data-program="Doubles Night">Join</button></article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contacts">
+    <div class="footer-row">
+      <a href="#top" class="logo"><svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M16 3c2.6 0 4.6 2 4.6 4.5 0 1.3-.5 2.4-1.4 3.2 2.2-.6 4.6.3 5.8 2.3 1.3 2.2.6 5-1.5 6.4 1.6 1.4 2 3.8.9 5.7-1.3 2.2-4.1 3-6.4 1.8L16 29l-2-2.1c-2.3 1.2-5.1.4-6.4-1.8-1.1-1.9-.7-4.3.9-5.7-2.1-1.4-2.8-4.2-1.5-6.4 1.2-2 3.6-2.9 5.8-2.3-.9-.8-1.4-1.9-1.4-3.2C11.4 5 13.4 3 16 3z"/></svg><span>ACE ACADEMY</span></a>
+      <nav class="nav footer-nav" aria-label="Footer"><a href="#about">About</a><a href="#programs">Programs</a><a href="#coaches">Coaches</a><a href="#events">Events</a><a href="#contacts">Contacts</a></nav>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r=".8" class="fill"/></svg></a>
+        <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M20 5 3.5 11.5l5 1.8L18 7l-7.5 7.5v4.5l3-3 4 3z"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-3.8A8 8 0 1 1 8 19z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z" class="fill"/></svg></a>
+      </div>
+    </div>
+    <p class="footer-meta">ul. Tennisnaya 15 · +7 (900) 000-00-00 · hello@ace-academy.example · © <span class="year"></span> Ace Academy</p>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+
+  <!-- ============ MODALS ============ -->
+  <div class="modal" id="booking" role="dialog" aria-modal="true" aria-labelledby="booking-title" hidden>
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div class="booking-form-wrap">
+        <h3 id="booking-title" class="h3">Book a trial lesson</h3>
+        <p class="muted">Leave your details — we will call you back within an hour.</p>
+        <form class="booking-form" novalidate>
+          <label>Name<input name="name" type="text" placeholder="Your name" autocomplete="name"><em></em></label>
+          <label>Phone<input name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel"><em></em></label>
+          <label>Program
+            <select name="program">
+              <option>Beginner Program</option><option>Intermediate Program</option><option>Advanced Program</option>
+              <option>Winter Junior Cup</option><option>Open Day</option><option>Doubles Night</option>
+            </select>
+          </label>
+          <label>Preferred date<input name="date" type="date"><em></em></label>
+          <button class="btn-pill btn-lime submit" type="submit">Send request <span class="arrow-dot outline"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span></button>
+        </form>
+      </div>
+      <div class="booking-done" hidden>
+        <div class="done-ball"></div>
+        <h3 class="h3">Request sent!</h3>
+        <p class="muted">See you on the court, <span class="done-name"></span>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="info" role="dialog" aria-modal="true" hidden>
+    <div class="modal-box wide">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div class="info-content"></div>
+    </div>
+  </div>
+
+  <div class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
